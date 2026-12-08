@@ -161,13 +161,13 @@ $ ./my_program ...
   [>> pcap_platform_finddevs (2) from pcap_findalldevs pcap.c:730]
    [>> pcap_findalldevs_interfaces (3) from pcap_platform_finddevs pcap-linux.c:1769]
     [>> can_be_bound (4) from pcap_findalldevs_interfaces fad-getad.c:207]
-    [<< can_be_bound (4)
+    [&lt;&lt; can_be_bound (4)
     [>> get_sa_len (4) from pcap_findalldevs_interfaces fad-getad.c:223]
-    [<< get_sa_len (4)
+    [&lt;&lt; get_sa_len (4)
     [>> pcap_add_addr_to_if (4) from pcap_findalldevs_interfaces fad-getad.c:270]
      [>> pcap_find_or_add_if (5) from pcap_add_addr_to_if pcap.c:1094]
       [>> get_if_description (6) from pcap_find_or_add_if pcap.c:1059]
-      [<< get_if_description (6)
+      [&lt;&lt; get_if_description (6)
       [>> pcap_find_or_add_dev (6) from pcap_find_or_add_if pcap.c:1058]
 [...]
 </pre>
