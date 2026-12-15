@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 </HEAD><BODY>
 <H1>Man page of PCAP_OPEN_DEAD</H1>
-Section: Misc. Reference Manual Pages (3PCAP)<BR>Updated: 3 January 2014<BR>
+Section: Misc. Reference Manual Pages (3PCAP)<BR>Updated: 15 December 2026<BR>
 <A HREF="./">Return to Main Contents</A><HR>
 <DIV class=version_boilerplate>
 <H4>This man page documents libpcap version 1.11.2-PRE-GIT.</H4>
@@ -94,7 +94,13 @@ should be specified if the packets to be written have time stamps in
 seconds and nanoseconds.  Its value does not affect
 <A HREF='./pcap_compile.3pcap.html'><B>pcap_compile</B></A>(3PCAP).
 
-<H2 id="lbAE">BACKWARD COMPATIBILITY</H2>
+<H2 id="lbAE">RETURN VALUE</H2>
+
+Both functions return a
+<CODE>pcap_t *</CODE>
+
+on success and a null pointer on a memory allocation failure.
+<H2 id="lbAF">BACKWARD COMPATIBILITY</H2>
 
 The
 <B>pcap_open_dead_with_tstamp_precision</B>()
@@ -102,7 +108,7 @@ The
 function became available in libpcap release 1.5.1.  In previous
 releases, there was no mechanism to open a savefile for writing with
 time stamps given in seconds and nanoseconds.
-<H2 id="lbAF">SEE ALSO</H2>
+<H2 id="lbAG">SEE ALSO</H2>
 
 <A HREF='./pcap.3pcap.html'><B>pcap</B></A>(3PCAP),
 
@@ -112,7 +118,7 @@ time stamps given in seconds and nanoseconds.
 
 <HR>
 <H2>COLOPHON</H2>
-This HTML man page was generated at 16:51:30 GMT, November 24, 2026
+This HTML man page was generated at 14:00:47 GMT, December 15, 2026
 from a source man page in "The Tcpdump Group" git repositories
 using man2html and other tools.
 </BODY>

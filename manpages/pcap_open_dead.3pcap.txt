@@ -43,6 +43,10 @@ DESCRIPTION
        written have time stamps in seconds and nanoseconds.  Its value does not
        affect pcap_compile(3PCAP).
 
+RETURN VALUE
+       Both functions return a pcap_t * on success and a null pointer on a mem-
+       ory allocation failure.
+
 BACKWARD COMPATIBILITY
        The pcap_open_dead_with_tstamp_precision() function became available  in
        libpcap  release 1.5.1.  In previous releases, there was no mechanism to
@@ -52,4 +56,4 @@ BACKWARD COMPATIBILITY
 SEE ALSO
        pcap(3PCAP), pcap-linktype(7)
 
-                                 3 January 2014           PCAP_OPEN_DEAD(3PCAP)
+                                15 December 2026          PCAP_OPEN_DEAD(3PCAP)
