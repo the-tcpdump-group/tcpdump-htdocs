@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 </HEAD><BODY>
 <H1>Man page of PCAP_DUMP</H1>
-Section: Misc. Reference Manual Pages (3PCAP)<BR>Updated: 8 March 2015<BR>
+Section: Misc. Reference Manual Pages (3PCAP)<BR>Updated: 28 December 2026<BR>
 <A HREF="./">Return to Main Contents</A><HR>
 <DIV class=version_boilerplate>
 <H4>This man page documents libpcap version 1.11.2-PRE-GIT.</H4>
@@ -24,8 +24,8 @@ pcap_dump - write a packet to a capture file
 <PRE>
 <B>#include &lt;pcap/pcap.h&gt;
 </B>
-<B>void pcap_dump(u_char *user, struct pcap_pkthdr *h,
-    u_char *sp);
+<B>void pcap_dump(u_char *user, const struct pcap_pkthdr *h,
+    const u_char *sp);
 </B></PRE>
 
 <H2 id="lbAD">DESCRIPTION</H2>
@@ -58,7 +58,7 @@ as returned by
 
 <HR>
 <H2>COLOPHON</H2>
-This HTML man page was generated at 16:51:28 GMT, November 24, 2026
+This HTML man page was generated at 14:38:52 GMT, December 30, 2026
 from a source man page in "The Tcpdump Group" git repositories
 using man2html and other tools.
 </BODY>

@@ -18,8 +18,8 @@ NAME
 SYNOPSIS
        #include <pcap/pcap.h>
 
-       void pcap_dump(u_char *user, struct pcap_pkthdr *h,
-           u_char *sp);
+       void pcap_dump(u_char *user, const struct pcap_pkthdr *h,
+           const u_char *sp);
 
 DESCRIPTION
        pcap_dump()   outputs   a   packet   to  the  ``savefile''  opened  with
@@ -31,4 +31,4 @@ DESCRIPTION
 SEE ALSO
        pcap(3PCAP)
 
-                                  8 March 2015                 PCAP_DUMP(3PCAP)
+                                28 December 2026               PCAP_DUMP(3PCAP)
